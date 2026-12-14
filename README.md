@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @jtadams02
-- 👀 I'm a current undergraduate at the University of Alabama majoring in Computer Science
-- 👨‍✈️ Software Engineer Intern @ United Airlines
-- 😎 I'm focusing on Software Engineering, with Backend Development being my favorite! I also have an interest in Cybersecurity and am the Competiton Team Leader for the University of Alabama's Cybersecurity Team. I've lead our team to top finishes placing us top 40 in National Cyber Leage, and top 20 in the ICL Collegiate Cup
+- I'm a Software Engineer working at Capital One
+- I graduated from the University of Alabama with a B.S. in Computer Science in 2025
 - 🌱 My profile will house practically everything that I do!
 
 <!---
